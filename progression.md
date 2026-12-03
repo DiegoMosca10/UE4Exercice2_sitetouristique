@@ -10,3 +10,4 @@ Loïc a fait:
 - Ajout des détails et de la spécification  
 2. **Une page sur l'hébergement à Genève**  
 - début de la structure (header, footer,...)
+- petit détails (ex:paragraphes)
