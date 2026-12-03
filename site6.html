@@ -41,6 +41,105 @@
       </dl>
     </section>
 
+    <section id="budget">
+      <h2>2. Fourchette de prix par nuit (en francs suisses)</h2>
+      <p>Les tarifs ci-dessous sont des moyennes constatées hors très haute saison (Noël/Nouvel An à Saint-Moritz ou Davos pendant le WEF) :</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Type d'hébergement</th>
+            <th>Prix moyen (CHF)</th>
+            <th>Ce qui est inclus</th>
+            <th>À savoir</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Camping (emplacement tente)</strong></td>
+            <td>25.– à 45.–</td>
+            <td>Emplacement + accès sanitaires</td>
+            <td>Camping sauvage interdit dans presque tous les cantons (sauf au-dessus de la limite des forêts pour une nuit).</td>
+          </tr>
+          <tr>
+            <td><strong>Auberge de jeunesse (lit en dortoir)</strong></td>
+            <td>45.– à 70.–</td>
+            <td>Draps et petit-déjeuner buffet</td>
+            <td>Réduction si vous prenez la carte de membre annuelle.</td>
+          </tr>
+          <tr>
+            <td><strong>Cabane CAS (demi-pension)</strong></td>
+            <td>75.– à 95.–</td>
+            <td>Nuitée, repas du soir et petit-déj</td>
+            <td>Prenez un sac à viande (drap de soie/coton), c'est obligatoire.</td>
+          </tr>
+          <tr>
+            <td><strong>Hôtel 3 étoiles (chambre double)</strong></td>
+            <td>160.– à 260.–</td>
+            <td>Chambre, parfois petit-déj</td>
+            <td>Les prises électriques sont de type J (3 broches).</td>
+          </tr>
+          <tr>
+            <td><strong>Palace / Hôtel 5 étoiles</strong></td>
+            <td>500.– et plus</td>
+            <td>Accès spa, conciergerie, vue lac/montagne</td>
+            <td>Fréquent sur les rives du Léman, à Lucerne et dans les Grisons.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="astuces">
+      <h2>3. Trois trucs à ne pas oublier avant de réserver</h2>
+      <ul>
+        <li><strong>La taxe de séjour (Kurtaxe) :</strong> Elle n'est presque jamais comprise dans le prix affiché sur les plateformes. Comptez entre 2.50 et 7.– CHF par personne et par nuit à régler sur place.</li>
+        <li><strong>Les cartes d'hôtes gratuites :</strong> Dès une nuit passée à l'hôtel dans des villes comme Genève, Lausanne, Bâle ou Montreux, demandez votre carte de transport à la réception. Elle offre les bus, trams et parfois les bateaux gratuitement pendant tout le séjour.</li>
+        <li><strong>Le bruit des cloches :</strong> Si vous réservez un chalet « au calme » à la campagne en été, sachez que les vaches portent des cloches jour et nuit. Les fenêtres suisses isolent bien, mais prévoyez des boules Quies si vous dormez fenêtre ouverte.</li>
+      </ul>
+
+      <details>
+        <summary>Note sur le paiement et la monnaie</summary>
+        <p>Presque tous les hôtels acceptent les cartes bancaires et Twint (l'application de paiement suisse). En cabane de montagne isolée, gardez toujours du liquide en francs suisses (CHF), car le terminal carte dépend parfois du réseau satellite.</p>
+      </details>
+    </section>
+
+    <hr>
+
+    <section id="alerte">
+      <h2>4. Demander une recommandation selon votre itinéraire</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Précisez votre recherche</legend>
+          
+          <p>
+            <label for="region">Canton ou région visée :</label><br>
+            <select id="region" name="region">
+              <option value="valais">Valais (Zermatt, Verbier, Val d'Anniviers...)</option>
+              <option value="leman">Arc lémanique (Genève, Lausanne, Lavaux)</option>
+              <option value="oberland">Oberland bernois (Interlaken, Grindelwald)</option>
+              <option value="grisons">Grisons (Coire, Engadine)</option>
+              <option value="tessin">Tessin (Lugano, Locarno)</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="voyageurs">Nombre de personnes :</label><br>
+            <input type="number" id="voyageurs" name="voyageurs" min="1" max="15" value="2">
+          </p>
+
+          <p>
+            <label for="details">Ce que vous cherchez exactement :</label><br>
+            <textarea id="details" name="details" rows="4" cols="45" placeholder="Ex: Un hôtel proche d'une gare CFF avec local à vélos sécurisé..."></textarea>
+          </p>
+
+          <p>
+            <button type="submit">Envoyer la demande</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+
+
 
     </main>
     <footer>
