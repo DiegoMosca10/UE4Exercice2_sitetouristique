@@ -12,3 +12,4 @@ Loïc a fait:
 - début de la structure (header, footer,...)
 - petit détails (ex:paragraphes)
 - remplissage du main
+- dernière modification de la page
